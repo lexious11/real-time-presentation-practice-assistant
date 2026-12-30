@@ -1,0 +1,67 @@
+Reference,System Output,Error Type
+minggu lalu,mengguna lo,Substitution
+saya mengalami hari yang cukup sibuk di kampus,saya mengalami hari yang cukup sibuk di kampus,Correct
+pagi,kegihari,Substitution
+hari,,Deletion
+saya berangkat dari rumah menggunakan,saya berangkat dari rumah menggunakan,Correct
+kereta,kreatap,Substitution
+menuju jakarta dan,menuju jakarta dan,Correct
+,perjalanan,Insertion
+perjalanannya memakan,yang mengakan,Substitution
+waktu hampir satu setengah jam,waktu hampir satu setengah jam,Correct
+sesampainya,disini,Substitution
+di kampus,,Deletion
+saya,saya,Correct
+langsung,laksung,Substitution
+bertemu dengan teman,bertemu dengan teman,Correct
+satu,saya,Substitution
+kelompok,,Deletion
+untuk,untuk,Correct
+membahas,memas,Substitution
+tugas besar yang,tugas besar yang,Correct
+,sangat,Insertion
+tenggat waktunya,waktu tunya,Substitution
+tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus,tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus,Correct
+,begini pemurogaman,Insertion
+bagian pemrograman sedangkan teman,sedang gak dan temen,Substitution
+saya,saya,Correct
+menyiapkan laporan,menyebkan aporan,Substitution
+dan,dan,Correct
+slide presentasi,selat presentationasi,Substitution
+siang,siang,Correct
+,hari,Insertion
+harinya,nya,Substitution
+kami makan di kantin,kami makan di kantin,Correct
+lalu,kalau,Substitution
+melanjutkan,melanjutkan,Correct
+mengerjakan,menggeriakan,Substitution
+di,di,Correct
+,perpus,Insertion
+perpustakaan,lakaan,Substitution
+sampai,sampai,Correct
+sore,seorang,Substitution
+ketika,ketika,Correct
+hendak,anak,Substitution
+pulang,pulang,Correct
+,ujan,Insertion
+hujan turun dengan,durun langsung langsung,Substitution
+sangat deras jadi kami menunggu di lobi sambil mengobrol tentang,sangat deras jadi kami menunggu di lobi sambil mengobrol tentang,Correct
+rencana liburan akhir tahun,rancangan leburan akertown bubrapa,Substitution
+beberapa,,Deletion
+teman,teman,Correct
+ingin,ini,Substitution
+pergi,pergi,Correct
+ke bandung,kebando sementarah,Substitution
+sementara,,Deletion
+yang lain lebih suka,yang lain lebih suka,Correct
+mengunjungi,mengunggungi,Substitution
+keluarga di,keluarga di,Correct
+,okre,Insertion
+yogyakarta,kartak,Substitution
+walaupun,walaupun,Correct
+melelahkan,melalakan,Substitution
+hari itu terasa menyenangkan karena,hari itu terasa menyenangkan karena,Correct
+pekerjaan,pekerjian,Substitution
+kami,kami,Correct
+berjalan lancar,berjalanan caras,Substitution
+dan kami semua saling membantu,dan kami semua saling membantu,Correct

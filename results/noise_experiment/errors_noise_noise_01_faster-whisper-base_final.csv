@@ -1,0 +1,42 @@
+Reference,System Output,Error Type
+selamat pagi semuanya pada kesempatan kali ini saya akan mempresentasikan,selamat pagi semuanya pada kesempatan kali ini saya akan mempresentasikan,Correct
+,pro,Insertion
+proyek,aik,Substitution
+akhir untuk,akhir untuk,Correct
+mata,matakulia,Substitution
+kuliah,,Deletion
+pengenalan suara,pengenalan suara,Correct
+,pro,Insertion
+proyek,aik,Substitution
+ini berisi sebuah aplikasi yang membantu,ini berisi sebuah aplikasi yang membantu,Correct
+mahasiswa,masiswa,Substitution
+berlatih,berlatih,Correct
+presentasi banyak mahasiswa,banyak masis wah,Substitution
+merasa,merasa,Correct
+gugup,guguk,Substitution
+ketika harus berbicara di depan kelas dan sering kali mereka tidak,ketika harus berbicara di depan kelas dan sering kali mereka tidak,Correct
+menyadari,menyeadari,Substitution
+kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering,kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering,Correct
+berhenti,berhati,Substitution
+dan ada pula yang mengulang kata yang sama berkali kali,dan ada pula yang mengulang kata yang sama berkali kali,Correct
+aplikasi,apalikasi,Substitution
+ini,ini,Correct
+mendengarkan,menengarkan,Substitution
+suara pengguna,suara pengguna,Correct
+secara,sarah,Substitution
+langsung lalu,langsung lalu,Correct
+menampilkan teks,menambilkan tekst,Substitution
+yang,yang,Correct
+diucapkan,diusapkan,Substitution
+ketika pengguna masih berbicara setelah latihan selesai pengguna bisa melihat berapa kata yang diucapkan setiap menit dan seberapa sering,ketika pengguna masih berbicara setelah latihan selesai pengguna bisa melihat berapa kata yang diucapkan setiap menit dan seberapa sering,Correct
+jeda,tidak,Substitution
+panjang terjadi dengan begitu pengguna dapat memperbaiki cara,panjang terjadi dengan begitu pengguna dapat memperbaiki cara,Correct
+,berbicara,Insertion
+berbicaranya,nya,Substitution
+sedikit demi sedikit sebelum hari presentasi yang sebenarnya seluruh proses pengenalan,sedikit demi sedikit sebelum hari presentasi yang sebenarnya seluruh proses pengenalan,Correct
+suara,cara,Substitution
+berjalan di laptop pengguna sendiri tanpa layanan dari internet terima kasih,berjalan di laptop pengguna sendiri tanpa layanan dari internet terima kasih,Correct
+atas perhatiannya,telah seperhatiannya,Substitution
+dan mari kita lihat bagaimana aplikasi ini,dan mari kita lihat bagaimana aplikasi ini,Correct
+,buat,Insertion
+bekerja,kerja,Substitution

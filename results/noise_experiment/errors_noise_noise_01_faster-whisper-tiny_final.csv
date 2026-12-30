@@ -1,0 +1,59 @@
+Reference,System Output,Error Type
+selamat pagi,selamat pagi,Correct
+semuanya,semua,Substitution
+pada,pada,Correct
+kesempatan,keseparan,Substitution
+kali ini saya akan mempresentasikan,kali ini saya akan mempresentasikan,Correct
+proyek,peraik,Substitution
+akhir untuk,akhir untuk,Correct
+mata,matak,Substitution
+kuliah pengenalan suara,kuliah pengenalan suara,Correct
+proyek ini berisi sebuah aplikasi yang,penyakmazis wab menurut saya gue gue,Substitution
+membantu mahasiswa berlatih presentasi banyak mahasiswa merasa gugup,,Deletion
+ketika harus berbicara di depan kelas dan,ketika harus berbicara di depan kelas dan,Correct
+sering,sereng,Substitution
+kali mereka tidak menyadari,kali mereka tidak menyadari,Correct
+,ke,Insertion
+kebiasaan,biasaan,Substitution
+bicara mereka sendiri ada yang berbicara,bicara mereka sendiri ada yang berbicara,Correct
+terlalu,teralu,Substitution
+cepat ada yang,cepat ada yang,Correct
+terlalu sering berhenti,teralu sereng beran,Substitution
+dan ada,dan ada,Correct
+pula,pulah,Substitution
+yang mengulang kata yang sama,yang mengulang kata yang sama,Correct
+berkali kali,berkalikali abulikasi,Substitution
+aplikasi,,Deletion
+ini,ini,Correct
+mendengarkan,menengarkan,Substitution
+suara,suara,Correct
+pengguna secara,funguna cara,Substitution
+langsung lalu,langsung lalu,Correct
+menampilkan teks,menambil kantak,Substitution
+yang,yang,Correct
+diucapkan,diusapkan,Substitution
+ketika,ketika,Correct
+pengguna,funguna,Substitution
+masih berbicara setelah,masih berbicara setelah,Correct
+latihan,latian,Substitution
+selesai pengguna bisa melihat berapa kata yang,selesai pengguna bisa melihat berapa kata yang,Correct
+,di,Insertion
+diucapkan,ucapkan,Substitution
+setiap menit dan seberapa sering,setiap menit dan seberapa sering,Correct
+jeda,tidak,Substitution
+panjang terjadi dengan begitu pengguna dapat memperbaiki cara berbicaranya,panjang terjadi dengan begitu pengguna dapat memperbaiki cara berbicaranya,Correct
+sedikit,dikit,Substitution
+demi sedikit sebelum hari,demi sedikit sebelum hari,Correct
+presentasi,präsentasi,Substitution
+yang sebenarnya seluruh,yang sebenarnya seluruh,Correct
+proses pengenalan,process fengenalan,Substitution
+suara berjalan,suara berjalan,Correct
+di,dilaptuk,Substitution
+laptop,,Deletion
+pengguna sendiri,pengguna sendiri,Correct
+tanpa,tantah,Substitution
+layanan dari internet terima kasih,layanan dari internet terima kasih,Correct
+atas perhatiannya,adalah sporhatiannya,Substitution
+dan mari kita lihat bagaimana aplikasi ini,dan mari kita lihat bagaimana aplikasi ini,Correct
+,yang besar,Insertion
+bekerja,saja,Substitution

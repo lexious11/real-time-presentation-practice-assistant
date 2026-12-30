@@ -1,0 +1,46 @@
+Reference,System Output,Error Type
+minggu lalu saya mengalami hari yang cukup sibuk di kampus,minggu lalu saya mengalami hari yang cukup sibuk di kampus,Correct
+pagi,kagi,Substitution
+hari saya berangkat dari rumah menggunakan,hari saya berangkat dari rumah menggunakan,Correct
+kereta,kretak,Substitution
+menuju jakarta dan perjalanannya,menuju jakarta dan perjalanannya,Correct
+memakan,memakun,Substitution
+waktu,waktu,Correct
+hampir,1,Substitution
+satu,,Deletion
+setengah jam sesampainya di,setengah jam sesampainya di,Correct
+kampus,kapus,Substitution
+saya langsung bertemu dengan teman satu kelompok untuk membahas tugas besar yang,saya langsung bertemu dengan teman satu kelompok untuk membahas tugas besar yang,Correct
+,kengat,Insertion
+tenggat,kengat,Substitution
+waktunya tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus bagian,waktunya tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus bagian,Correct
+pemrograman,pemurungan,Substitution
+sedangkan,sedangkan,Correct
+,dan,Insertion
+teman saya,teman saya,Correct
+menyiapkan laporan,menyapkan aporan,Substitution
+dan,dan,Correct
+slide,selat,Substitution
+presentasi siang harinya kami makan di kantin,presentasi siang harinya kami makan di kantin,Correct
+lalu,nalu,Substitution
+melanjutkan mengerjakan di perpustakaan sampai,melanjutkan mengerjakan di perpustakaan sampai,Correct
+sore,seore,Substitution
+ketika,ketika,Correct
+hendak,anak,Substitution
+pulang,pulang,Correct
+hujan,bujang,Substitution
+turun dengan sangat deras jadi kami menunggu di,turun dengan sangat deras jadi kami menunggu di,Correct
+lobi,lobby,Substitution
+sambil mengobrol tentang,sambil mengobrol tentang,Correct
+rencana liburan,renganya naliburan,Substitution
+akhir tahun beberapa teman ingin pergi,akhir tahun beberapa teman ingin pergi,Correct
+ke,kebandung,Substitution
+bandung,,Deletion
+sementara yang lain lebih suka mengunjungi keluarga di,sementara yang lain lebih suka mengunjungi keluarga di,Correct
+,yokea,Insertion
+yogyakarta,karta,Substitution
+walaupun,walaupun,Correct
+melelahkan,melalahkan,Substitution
+hari itu terasa menyenangkan karena pekerjaan kami berjalan,hari itu terasa menyenangkan karena pekerjaan kami berjalan,Correct
+lancar,nanggar,Substitution
+dan kami semua saling membantu,dan kami semua saling membantu,Correct

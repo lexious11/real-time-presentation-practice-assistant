@@ -1,0 +1,41 @@
+Reference,System Output,Error Type
+sekarang saya akan,sekarang saya akan,Correct
+menjelaskan,menjalaskan,Substitution
+cara kerja sistem ini secara singkat pertama mikrofon menangkap suara dan mengirimkannya dalam potongan kecil masing masing sekitar,cara kerja sistem ini secara singkat pertama mikrofon menangkap suara dan mengirimkannya dalam potongan kecil masing masing sekitar,Correct
+tiga puluh milidetik,30 ml detik,Substitution
+kedua sebuah detektor aktivitas suara,kedua sebuah detektor aktivitas suara,Correct
+memeriksa,memreksa,Substitution
+apakah potongan itu berisi ucapan atau hanya,apakah potongan itu berisi ucapan atau hanya,Correct
+keheningan,kehendangan,Substitution
+ketiga potongan yang berisi ucapan dikumpulkan,ketiga potongan yang berisi ucapan dikumpulkan,Correct
+ke,kedalam,Substitution
+dalam,,Deletion
+penyimpanan sementara setiap satu detik model whisper yang,penyimpanan sementara setiap satu detik model whisper yang,Correct
+berjalan,merjalan,Substitution
+di komputer ini mengubah audio yang sudah terkumpul menjadi,di komputer ini mengubah audio yang sudah terkumpul menjadi,Correct
+teks,tek,Substitution
+sementara ketika pengguna berhenti berbicara selama sekitar,sementara ketika pengguna berhenti berbicara selama sekitar,Correct
+tujuh,7,Substitution
+persepuluh detik kalimat tersebut dianggap selesai dan,persepuluh detik kalimat tersebut dianggap selesai dan,Correct
+teks,tekst,Substitution
+akhirnya,akhirnya,Correct
+ditampilkan dua,ditambilkan 2,Substitution
+ukuran yang penting dalam evaluasi adalah,ukuran yang penting dalam evaluasi adalah,Correct
+word error rate,world arrow red,Substitution
+dan,dan,Correct
+latency word error rate,retention world arrow red,Substitution
+menghitung,menghitung,Correct
+kata,katanya,Substitution
+yang salah hilang atau,yang salah hilang atau,Correct
+berlebih,berlebi,Substitution
+dibandingkan,dibandingkan,Correct
+,tekst,Insertion
+teks referensi latency,referenci laitan si,Substitution
+mengukur berapa lama,mengukur berapa lama,Correct
+teks,tekst,Substitution
+muncul setelah suara diucapkan,muncul setelah suara diucapkan,Correct
+model,,Deletion
+yang lebih besar biasanya lebih akurat tetapi lebih lambat sehingga kita perlu mencari,yang lebih besar biasanya lebih akurat tetapi lebih lambat sehingga kita perlu mencari,Correct
+,ke,Insertion
+keseimbangan,sayang,Substitution
+yang cocok untuk penggunaan secara langsung,yang cocok untuk penggunaan secara langsung,Correct
