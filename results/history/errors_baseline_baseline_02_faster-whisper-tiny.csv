@@ -1,0 +1,43 @@
+Reference,System Output,Error Type
+sekarang saya akan menjelaskan cara kerja sistem ini secara,sekarang saya akan menjelaskan cara kerja sistem ini secara,Correct
+singkat pertama mikrofon menangkap,sinkat perthama mikrofen menangkapsuara,Substitution
+suara,,Deletion
+dan mengirimkannya dalam potongan kecil masing masing sekitar,dan mengirimkannya dalam potongan kecil masing masing sekitar,Correct
+tiga puluh milidetik kedua,30 mili detic keduanya,Substitution
+sebuah,sebuah,Correct
+detektor aktivitas suara,detek toraktifitasuara memereksa,Substitution
+memeriksa,,Deletion
+apakah potongan itu,apakah potongan itu,Correct
+berisi ucapan,berisui capan,Substitution
+atau hanya,atau hanya,Correct
+,kehain,Insertion
+keheningan,dengan,Substitution
+ketiga potongan yang berisi ucapan,ketiga potongan yang berisi ucapan,Correct
+dikumpulkan ke dalam penyimpanan,di kumpulkan kedalam penyimpahanan,Substitution
+sementara setiap satu,sementara setiap satu,Correct
+detik,dotik,Substitution
+model,model,Correct
+,list,Insertion
+whisper,perh,Substitution
+yang berjalan di,yang berjalan di,Correct
+komputer,komputter,Substitution
+ini mengubah audio yang sudah terkumpul menjadi,ini mengubah audio yang sudah terkumpul menjadi,Correct
+teks,text,Substitution
+sementara ketika pengguna,sementara ketika pengguna,Correct
+berhenti,berhan,Substitution
+berbicara selama sekitar tujuh persepuluh detik kalimat,,Deletion
+tersebut dianggap selesai dan teks akhirnya,tersebut dianggap selesai dan teks akhirnya,Correct
+ditampilkan dua,di tempatkan,Substitution
+ukuran yang penting dalam evaluasi adalah word error rate dan latency word error rate menghitung kata yang salah hilang,,Deletion
+atau berlebih dibandingkan,atau berlebih dibandingkan,Correct
+teks referensi latency,text reference latanci,Substitution
+mengukur berapa lama,mengukur berapa lama,Correct
+teks muncul,text menguncul,Substitution
+setelah suara,setelah suara,Correct
+,di,Insertion
+diucapkan model,ucapkan modela,Substitution
+yang lebih besar biasanya lebih akurat tetapi lebih lambat sehingga kita,yang lebih besar biasanya lebih akurat tetapi lebih lambat sehingga kita,Correct
+perlu mencari keseimbangan,peruminkari ke seimangan,Substitution
+yang,yang,Correct
+cocok,rojak,Substitution
+untuk penggunaan secara langsung,untuk penggunaan secara langsung,Correct

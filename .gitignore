@@ -3,3 +3,6 @@ __pycache__/
 sessions/
 .venv/
 venv/
+*.wav
+*.mp3
+*.m4a

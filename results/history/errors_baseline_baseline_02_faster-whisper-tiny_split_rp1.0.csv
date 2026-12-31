@@ -1,0 +1,54 @@
+Reference,System Output,Error Type
+sekarang saya akan menjelaskan cara kerja sistem ini secara,sekarang saya akan menjelaskan cara kerja sistem ini secara,Correct
+singkat,sinkat,Substitution
+pertama mikrofon,pertama mikrofon,Correct
+menangkap suara dan mengirimkannya dalam,menangkapsuara dan mengirimkan ini adalah,Substitution
+potongan kecil masing masing sekitar,potongan kecil masing masing sekitar,Correct
+tiga puluh milidetik,30 mili detic,Substitution
+kedua sebuah,kedua sebuah,Correct
+,detek,Insertion
+detektor aktivitas suara memeriksa,torak di fitasuara membreksa,Substitution
+apakah potongan itu berisi ucapan atau hanya,apakah potongan itu berisi ucapan atau hanya,Correct
+,kehain,Insertion
+keheningan,dengan,Substitution
+ketiga potongan yang berisi ucapan,ketiga potongan yang berisi ucapan,Correct
+,di,Insertion
+dikumpulkan,kumpulkan,Substitution
+ke dalam penyimpanan sementara setiap satu,ke dalam penyimpanan sementara setiap satu,Correct
+detik,dotik,Substitution
+model,model,Correct
+,list,Insertion
+whisper,perh,Substitution
+yang berjalan di komputer ini mengubah audio yang sudah,yang berjalan di komputer ini mengubah audio yang sudah,Correct
+terkumpul menjadi teks,terkompor menggadit text,Substitution
+sementara ketika pengguna,sementara ketika pengguna,Correct
+berhenti,beranti,Substitution
+berbicara selama sekitar,berbicara selama sekitar,Correct
+tujuh persepuluh detik kalimat tersebut,tuju persepolu dotik kalimater sebut,Substitution
+dianggap selesai dan,dianggap selesai dan,Correct
+,tek,Insertion
+teks akhirnya ditampilkan dua,sakira di tamperkan 2,Substitution
+ukuran yang penting dalam,ukuran yang penting dalam,Correct
+,falwa,Insertion
+evaluasi,c,Substitution
+adalah word error rate dan,adalah word error rate dan,Correct
+latency,retensi,Substitution
+word error,word error,Correct
+rate,read,Substitution
+menghitung kata yang salah hilang atau berlebih dibandingkan,menghitung kata yang salah hilang atau berlebih dibandingkan,Correct
+teks referensi latency,text reference latanci,Substitution
+mengukur berapa lama,mengukur berapa lama,Correct
+teks,text,Substitution
+muncul setelah suara,muncul setelah suara,Correct
+diucapkan model yang,di ucapkan lepasar,Substitution
+lebih besar,,Deletion
+biasanya lebih akurat tetapi lebih lambat,biasanya lebih akurat tetapi lebih lambat,Correct
+sehingga,selingga,Substitution
+kita perlu,kita perlu,Correct
+,menjari,Insertion
+mencari keseimbangan,ke seimangan,Substitution
+yang,yang,Correct
+cocok,rojak,Substitution
+untuk,untuk,Correct
+penggunaan,konggunaan,Substitution
+secara langsung,secara langsung,Correct

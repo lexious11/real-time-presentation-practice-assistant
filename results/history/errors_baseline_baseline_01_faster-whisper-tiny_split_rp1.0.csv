@@ -1,0 +1,55 @@
+Reference,System Output,Error Type
+selamat pagi semuanya pada kesempatan kali ini saya akan,selamat pagi semuanya pada kesempatan kali ini saya akan,Correct
+mempresentasikan proyek,memperisantasiikan projekt,Substitution
+akhir untuk,akhir untuk,Correct
+mata,matak,Substitution
+kuliah pengenalan suara,kuliah pengenalan suara,Correct
+proyek,projekt,Substitution
+ini berisi sebuah aplikasi yang membantu,ini berisi sebuah aplikasi yang membantu,Correct
+,masih,Insertion
+mahasiswa,suah,Substitution
+berlatih presentasi,berlatih presentasi,Correct
+,manyak,Insertion
+banyak mahasiswa merasa gugup ketika,masi suam rasagu gue ketiga,Substitution
+harus berbicara di depan kelas dan sering kali mereka tidak menyadari,harus berbicara di depan kelas dan sering kali mereka tidak menyadari,Correct
+kebiasaan,kebiasan,Substitution
+bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan,bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan,Correct
+ada pula,adap bula,Substitution
+yang mengulang kata yang sama berkali kali,yang mengulang kata yang sama berkali kali,Correct
+aplikasi,apelikasi,Substitution
+ini,ini,Correct
+mendengarkan,menengarkan,Substitution
+suara pengguna,suara pengguna,Correct
+secara,cara,Substitution
+langsung lalu,langsung lalu,Correct
+menampilkan teks,menambilkan tek,Substitution
+yang,yang,Correct
+diucapkan,diuisabkan,Substitution
+ketika pengguna masih berbicara setelah,ketika pengguna masih berbicara setelah,Correct
+latihan selesai,latih hanslisai,Substitution
+pengguna bisa,pengguna bisa,Correct
+,mengembilkan,Insertion
+melihat,menihat,Substitution
+berapa kata yang,berapa kata yang,Correct
+,di,Insertion
+diucapkan setiap,ucapkan sistem,Substitution
+menit dan seberapa sering,menit dan seberapa sering,Correct
+jeda,jidapannya,Substitution
+panjang,,Deletion
+terjadi dengan begitu pengguna dapat memperbaiki cara,terjadi dengan begitu pengguna dapat memperbaiki cara,Correct
+berbicaranya,berbicaraannya,Substitution
+sedikit,sedikit,Correct
+demi sedikit,di misedikit,Substitution
+sebelum hari,sebelum hari,Correct
+presentasi,präsentasi,Substitution
+yang sebenarnya seluruh,yang sebenarnya seluruh,Correct
+proses,process,Substitution
+pengenalan suara berjalan,pengenalan suara berjalan,Correct
+di laptop,dilap top,Substitution
+pengguna sendiri tanpa,pengguna sendiri tanpa,Correct
+layanan,lainan,Substitution
+dari internet terima kasih,dari internet terima kasih,Correct
+atas,adas,Substitution
+perhatiannya dan,perhatiannya dan,Correct
+mari kita lihat,mereka tali hat,Substitution
+bagaimana aplikasi ini bekerja,bagaimana aplikasi ini bekerja,Correct

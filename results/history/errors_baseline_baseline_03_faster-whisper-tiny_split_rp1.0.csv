@@ -1,0 +1,50 @@
+Reference,System Output,Error Type
+minggu lalu,mengguna lo,Substitution
+saya mengalami hari yang cukup sibuk di kampus,saya mengalami hari yang cukup sibuk di kampus,Correct
+pagi,bagi,Substitution
+hari saya berangkat dari rumah menggunakan,hari saya berangkat dari rumah menggunakan,Correct
+kereta,kreata,Substitution
+menuju jakarta dan,menuju jakarta dan,Correct
+,perjalanan,Insertion
+perjalanannya memakan,neama makan,Substitution
+waktu,waktu,Correct
+hampir,hamper,Substitution
+satu setengah jam,satu setengah jam,Correct
+sesampainya di kampus,semangka ngembur temun,Substitution
+saya langsung bertemu,,Deletion
+dengan teman,dengan teman,Correct
+,teman,Insertion
+satu,satu,Correct
+kelompok,klompok,Substitution
+untuk membahas tugas besar yang,untuk membahas tugas besar yang,Correct
+,tengkat,Insertion
+tenggat waktunya,waktu yang,Substitution
+tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus,tinggal beberapa hari lagi kami membagi pekerjaan saya mengurus,Correct
+bagian pemrograman,begian pemerogaman,Substitution
+sedangkan teman,sedangkan teman,Correct
+,teman,Insertion
+saya menyiapkan laporan,yang menyebkan lapuran,Substitution
+dan,dan,Correct
+slide presentasi,select presentationasi,Substitution
+siang harinya kami makan di kantin,siang harinya kami makan di kantin,Correct
+lalu melanjutkan mengerjakan,ngalum langjutkan menggerjakan,Substitution
+di,di,Correct
+perpustakaan,perpustakan,Substitution
+sampai sore ketika hendak pulang hujan turun dengan sangat deras jadi kami menunggu di,sampai sore ketika hendak pulang hujan turun dengan sangat deras jadi kami menunggu di,Correct
+lobi,lobby,Substitution
+sambil mengobrol tentang,sambil mengobrol tentang,Correct
+,rancangan rancangan,Insertion
+rencana,rancangan,Substitution
+liburan akhir,liburan akhir,Correct
+tahun,loun,Substitution
+beberapa teman ingin,beberapa teman ingin,Correct
+pergi ke,pergik kebandung,Substitution
+bandung,,Deletion
+sementara yang lain lebih suka,sementara yang lain lebih suka,Correct
+mengunjungi keluarga di,mengunyuk dioknya kartak,Substitution
+yogyakarta,,Deletion
+walaupun,walaupun,Correct
+melelahkan,melalakan,Substitution
+hari itu terasa menyenangkan karena pekerjaan kami berjalan,hari itu terasa menyenangkan karena pekerjaan kami berjalan,Correct
+lancar,langkar,Substitution
+dan kami semua saling membantu,dan kami semua saling membantu,Correct

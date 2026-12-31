@@ -34,12 +34,12 @@ speech_rt/
 ├── results/
 │   ├── final_baseline/    # Selected baseline outputs
 │   ├── noise_experiment/  # Selected background-noise experiment outputs
+│   ├── history/           # Earlier runs and the prompt test
 │   └── final_results.csv
 ├── tests/                 # Automated unit tests
 ├── requirements.txt
 ├── run.bat                # Windows launcher
-├── .gitignore
-└── AI_USAGE_LOG.md
+└── .gitignore
 ```
 
 ## Requirements
@@ -97,10 +97,19 @@ The selected baseline results contain three recordings evaluated with both Whisp
 
 | Model | Average WER | Average CER | Average partial latency | Average RTF |
 |---|---:|---:|---:|---:|
-| Whisper Tiny | 34.60% | 11.73% | 0.827 s | 0.808 |
-| Whisper Base | 20.54% | 6.75% | 1.646 s | 0.990 |
+| Whisper Tiny | 34.60% | 11.73% | 0.948 s | 0.883 |
+| Whisper Base | 20.54% | 6.75% | 1.831 s | 1.005 |
 
 On these baseline samples, Whisper Base produced lower average WER/CER, while Whisper Tiny had lower measured partial latency. These results describe the tested recordings and setup; they are not a guarantee of performance for every speaker or device.
+
+These figures come from the `final` run of 17 December 2026 (`results/final_results.csv`). An earlier run of 16 December (`split_rp1.0`) gave the same WER/CER but lower latency (Tiny 0.827 s, RTF 0.808; Base 1.646 s, RTF 0.990), so timing varies between runs on the same recordings.
+
+### Earlier experiments
+
+`results/history/` keeps the earlier outputs, and `results/history/results.csv` lists every recorded run, including the final ones.
+
+- Whisper Tiny on `baseline_02`: WER 48.2% in the first run, 38.9% in the `split_rp1.0` run.
+- Filler-preservation prompt (`prompt`, Whisper Base, `baseline_01` and `baseline_03`): average WER 23.7%, compared with 19.7% in the `final` run on the same two recordings.
 
 The selected background-noise experiment contains two separately recorded noise-condition samples:
 
@@ -148,4 +157,4 @@ This repository package intentionally excludes the local `.venv`, Python cache f
 
 ## AI use
 
-AI tools were used during parts of brainstorming, implementation, debugging, testing, and documentation. The student remains responsible for reviewing the code, verifying results, understanding the implementation, and completing the **Student Verification** column in `AI_USAGE_LOG.md` based only on work actually performed. Do not leave the placeholders unchanged in the final submission.
+AI tools were used during parts of brainstorming, implementation, debugging, testing, and documentation. The AI Usage Log and AI Usage Declaration belong in the Technical Report. The student remains responsible for reviewing the code, verifying results, and understanding the implementation.

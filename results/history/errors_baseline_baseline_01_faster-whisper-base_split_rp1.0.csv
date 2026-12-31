@@ -1,0 +1,40 @@
+Reference,System Output,Error Type
+selamat pagi semuanya pada kesempatan kali ini saya akan,selamat pagi semuanya pada kesempatan kali ini saya akan,Correct
+mempresentasikan,mempercentasikan,Substitution
+proyek akhir untuk,proyek akhir untuk,Correct
+mata,matakulia,Substitution
+kuliah,,Deletion
+pengenalan suara proyek ini berisi sebuah aplikasi yang membantu,pengenalan suara proyek ini berisi sebuah aplikasi yang membantu,Correct
+mahasiswa,masiswa,Substitution
+berlatih,berlatih,Correct
+presentasi,prsentasi,Substitution
+banyak,banyak,Correct
+,masis,Insertion
+mahasiswa,mengamu,Substitution
+merasa gugup,merasa gugup,Correct
+ketika,ketiga,Substitution
+harus berbicara di depan kelas dan sering kali mereka tidak menyadari kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan,harus berbicara di depan kelas dan sering kali mereka tidak menyadari kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan,Correct
+ada pula,adap mulai,Substitution
+yang mengulang kata yang sama berkali kali aplikasi ini mendengarkan suara pengguna secara langsung lalu,yang mengulang kata yang sama berkali kali aplikasi ini mendengarkan suara pengguna secara langsung lalu,Correct
+menampilkan teks,menambil kontek,Substitution
+yang diucapkan ketika pengguna masih berbicara setelah latihan selesai pengguna bisa,yang diucapkan ketika pengguna masih berbicara setelah latihan selesai pengguna bisa,Correct
+melihat,men,Substitution
+berapa kata yang diucapkan setiap menit,,Deletion
+dan seberapa sering,dan seberapa sering,Correct
+jeda,jadap,Substitution
+panjang terjadi dengan begitu pengguna dapat memperbaiki cara,panjang terjadi dengan begitu pengguna dapat memperbaiki cara,Correct
+,berbicara,Insertion
+berbicaranya,nya,Substitution
+sedikit,sedikit,Correct
+demi,demisai,Substitution
+sedikit sebelum hari,sedikit sebelum hari,Correct
+presentasi,präsentasi,Substitution
+yang sebenarnya seluruh proses,yang sebenarnya seluruh proses,Correct
+,pengen,Insertion
+pengenalan,alan,Substitution
+suara berjalan di laptop pengguna sendiri tanpa,suara berjalan di laptop pengguna sendiri tanpa,Correct
+layanan,lainan,Substitution
+dari internet terima kasih,dari internet terima kasih,Correct
+atas,terseberhatiannya,Substitution
+perhatiannya,,Deletion
+dan mari kita lihat bagaimana aplikasi ini bekerja,dan mari kita lihat bagaimana aplikasi ini bekerja,Correct

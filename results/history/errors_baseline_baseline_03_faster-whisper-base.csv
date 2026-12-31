@@ -1,0 +1,42 @@
+Reference,System Output,Error Type
+minggu lalu saya mengalami hari yang cukup sibuk di kampus pagi hari saya berangkat dari rumah menggunakan,minggu lalu saya mengalami hari yang cukup sibuk di kampus pagi hari saya berangkat dari rumah menggunakan,Correct
+kereta,kretak,Substitution
+menuju jakarta dan perjalanannya memakan waktu hampir satu,menuju jakarta dan perjalanannya memakan waktu hampir satu,Correct
+setengah,setengajam,Substitution
+jam,,Deletion
+sesampainya di kampus saya langsung bertemu dengan teman satu kelompok untuk membahas,sesampainya di kampus saya langsung bertemu dengan teman satu kelompok untuk membahas,Correct
+,tu bagaimana,Insertion
+tugas besar,sebuah kemudian,Substitution
+yang,yang,Correct
+,tengat,Insertion
+tenggat waktunya tinggal,waktu nya terkalu,Substitution
+beberapa hari lagi,beberapa hari lagi,Correct
+kami,kamu,Substitution
+membagi pekerjaan saya mengurus bagian,membagi pekerjaan saya mengurus bagian,Correct
+pemrograman,pemerogaman,Substitution
+sedangkan teman saya,sedangkan teman saya,Correct
+menyiapkan,menyapkan,Substitution
+laporan dan,laporan dan,Correct
+slide,selain,Substitution
+presentasi siang harinya kami makan di kantin,presentasi siang harinya kami makan di kantin,Correct
+lalu melanjutkan,nalu melancutkan,Substitution
+mengerjakan di,mengerjakan di,Correct
+perpustakaan sampai,perpustakan s,Substitution
+sore,,Deletion
+ketika,ketika,Correct
+hendak,handak,Substitution
+pulang hujan turun dengan sangat deras jadi kami menunggu di,pulang hujan turun dengan sangat deras jadi kami menunggu di,Correct
+lobi,lobby,Substitution
+sambil mengobrol tentang rencana liburan akhir tahun beberapa teman ingin pergi,sambil mengobrol tentang rencana liburan akhir tahun beberapa teman ingin pergi,Correct
+ke,kebandung,Substitution
+bandung,,Deletion
+sementara yang lain lebih suka,sementara yang lain lebih suka,Correct
+mengunjungi,menggunjungi,Substitution
+keluarga di,keluarga di,Correct
+,yoknya,Insertion
+yogyakarta,karta,Substitution
+walaupun,walaupun,Correct
+melelahkan,melalakan,Substitution
+hari itu terasa menyenangkan karena pekerjaan kami berjalan,hari itu terasa menyenangkan karena pekerjaan kami berjalan,Correct
+lancar,lanjar,Substitution
+dan kami semua saling membantu,dan kami semua saling membantu,Correct

@@ -1,0 +1,37 @@
+Reference,System Output,Error Type
+selamat pagi semuanya pada kesempatan kali ini saya akan,selamat pagi semuanya pada kesempatan kali ini saya akan,Correct
+mempresentasikan,mempercentasikan,Substitution
+proyek akhir untuk,proyek akhir untuk,Correct
+mata,matakulnya,Substitution
+kuliah,,Deletion
+pengenalan suara proyek ini berisi sebuah aplikasi yang membantu,pengenalan suara proyek ini berisi sebuah aplikasi yang membantu,Correct
+mahasiswa berlatih presentasi,masiswa berlati prsentasi,Substitution
+banyak,banyak,Correct
+mahasiswa,masiswa,Substitution
+merasa,merasa,Correct
+,google,Insertion
+gugup ketika,ke 3,Substitution
+harus berbicara di depan kelas dan sering kali mereka tidak menyadari kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan ada pula yang mengulang kata yang sama berkali kali aplikasi ini mendengarkan suara pengguna secara langsung lalu,harus berbicara di depan kelas dan sering kali mereka tidak menyadari kebiasaan bicara mereka sendiri ada yang berbicara terlalu cepat ada yang terlalu sering berhenti dan ada pula yang mengulang kata yang sama berkali kali aplikasi ini mendengarkan suara pengguna secara langsung lalu,Correct
+menampilkan teks,menambil kontek,Substitution
+yang,yang,Correct
+diucapkan,diusapkan,Substitution
+ketika,ketika,Correct
+,dikap,Insertion
+pengguna masih berbicara setelah latihan selesai pengguna bisa melihat berapa kata yang diucapkan,pengguna masih berbicara setelah latihan selesai pengguna bisa melihat berapa kata yang diucapkan,Correct
+setiap,stepmenit,Substitution
+menit,,Deletion
+dan seberapa sering,dan seberapa sering,Correct
+jeda,jadap,Substitution
+panjang terjadi dengan begitu,panjang terjadi dengan begitu,Correct
+pengguna,penggunat,Substitution
+dapat memperbaiki cara berbicaranya sedikit,dapat memperbaiki cara berbicaranya sedikit,Correct
+demi,deminsialikit,Substitution
+sedikit,,Deletion
+sebelum hari,sebelum hari,Correct
+presentasi,präsentasi,Substitution
+yang sebenarnya,yang sebenarnya,Correct
+,selalu,Insertion
+seluruh,lalu,Substitution
+proses pengenalan suara berjalan di laptop pengguna sendiri tanpa,proses pengenalan suara berjalan di laptop pengguna sendiri tanpa,Correct
+layanan,lainan,Substitution
+dari internet terima kasih atas perhatiannya dan mari kita lihat bagaimana aplikasi ini bekerja,dari internet terima kasih atas perhatiannya dan mari kita lihat bagaimana aplikasi ini bekerja,Correct

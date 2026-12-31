@@ -1,0 +1,38 @@
+Reference,System Output,Error Type
+minggu lalu saya mengalami hari yang cukup sibuk di kampus pagi hari saya berangkat dari rumah menggunakan,minggu lalu saya mengalami hari yang cukup sibuk di kampus pagi hari saya berangkat dari rumah menggunakan,Correct
+kereta,kretak,Substitution
+menuju jakarta dan,menuju jakarta dan,Correct
+,perjalanan,Insertion
+perjalanannya,yang,Substitution
+memakan waktu hampir satu,memakan waktu hampir satu,Correct
+setengah jam sesampainya di kampus,setengajam sesam mampai nyadikan puas,Substitution
+saya langsung bertemu dengan teman satu kelompok untuk membahas tugas besar yang,saya langsung bertemu dengan teman satu kelompok untuk membahas tugas besar yang,Correct
+,tengat,Insertion
+tenggat waktunya tinggal,waktu nya tikal,Substitution
+beberapa hari lagi kami membagi pekerjaan saya mengurus bagian,beberapa hari lagi kami membagi pekerjaan saya mengurus bagian,Correct
+,pemroga,Insertion
+pemrograman,man,Substitution
+sedangkan teman saya,sedangkan teman saya,Correct
+menyiapkan,menyapkan,Substitution
+laporan dan,laporan dan,Correct
+slide,selain,Substitution
+presentasi siang harinya kami makan di kantin lalu melanjutkan mengerjakan di,presentasi siang harinya kami makan di kantin lalu melanjutkan mengerjakan di,Correct
+perpustakaan,perbustakan,Substitution
+sampai sore ketika hendak pulang hujan turun dengan sangat deras jadi kami menunggu di,sampai sore ketika hendak pulang hujan turun dengan sangat deras jadi kami menunggu di,Correct
+lobi,lobby,Substitution
+sambil mengobrol tentang,sambil mengobrol tentang,Correct
+rencana,rencanal,Substitution
+liburan akhir tahun beberapa teman ingin pergi,liburan akhir tahun beberapa teman ingin pergi,Correct
+ke,kebandung,Substitution
+bandung,,Deletion
+sementara yang lain lebih suka,sementara yang lain lebih suka,Correct
+,mengunyum,Insertion
+mengunjungi,jungi,Substitution
+keluarga di,keluarga di,Correct
+,yokeya,Insertion
+yogyakarta,karta,Substitution
+walaupun,walaupun,Correct
+melelahkan,melalahkan,Substitution
+hari itu terasa menyenangkan karena pekerjaan kami berjalan,hari itu terasa menyenangkan karena pekerjaan kami berjalan,Correct
+lancar,lanjar,Substitution
+dan kami semua saling membantu,dan kami semua saling membantu,Correct
